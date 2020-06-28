@@ -30,7 +30,7 @@ In my make-believe universe, I imagine sovereign entities ("nation-states") to b
 ## The "Jurisigraph" or "J-Graph":
 Since a picture is worth a bajillion words, here is a visualization of the Jurisdiction-Graph, ie. **"Jurisigraph"** or **"J-Graph"**-- the J-Graph shows the state of jurisdiction in my universe at any given point in time.  (Ie. Who is being ruled by whom and the hierarchy of jurisdiction-- ie. what laws you (a subject) are subject to.)
 
-![](https://user-images.githubusercontent.com/45280066/85957510-eb5b1980-b95b-11ea-8fe8-6c172ca039f6.png)
+![](https://user-images.githubusercontent.com/45280066/85958219-e1d4b000-b961-11ea-9220-6d17b9d0c91e.png)
 
 ## Future ideas/questions:
 1. Are subjects allowed to renounce their prime BDFL?  Ie. [Pull an Eduardo Saverin?](https://www.forbes.com/sites/briansolomon/2012/05/11/eduardo-saverin-renounces-u-s-citizenship-ahead-of-mega-facebook-ipo/#3fc6fd371ff6) (Prime BDFLs are the first BDFL a subject is subscribed to.  Hmm… does a child inherit his mom or dad's BDFL, if different?  Or is polygamy allowed in this universe?  Another edge case ("child with multiple parents") to contemplate later.) 
