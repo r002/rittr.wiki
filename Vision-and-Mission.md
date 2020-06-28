@@ -25,7 +25,7 @@ In my make-believe universe, I imagine sovereign entities ("nation-states") to b
 3. Subjects are the peons/peasants/plebeians/serfs of this world.  Due entirely to luck, they will never rise to any position of wealth, power, or influence.  They are destined to simply receive edicts on some random basis from their BDFL and are then expected to follow them or be punished.
 4. Only BDFLs can _**promulgate**_ (basically, "tweet") Edicts.
 5. BDFLs can _**"Submit an Application of Subservience"**_ to another BDFL (similar to Twitter's idea of "following" but with a twist).  _In Version 1, Subservience Applications are always automatically accepted._  Once a "beta" BDFL submits to another "alpha" BDFL's rule, all of the "beta" BDFL's subjects will also be subscribed to the "alpha" BDFL's EdictStream.  At this point, "beta" subjects will receive a unified "EdictStream" of both "alpha" and "beta" edicts.
-6. At any time, a beta BDFL can "declare independence" from an alpha BDFL ("unfollow").  When this renouncement happens, all beta subjects are likewise unsubscribed from the alpha EdictStream.  _In Version 1, all Declarations of Independence are always automatically accepted._
+6. At any time, a beta BDFL can _**"declare independence"**_ from an alpha BDFL ("unfollow").  When this renouncement happens, all beta subjects are likewise unsubscribed from the alpha EdictStream.  _In Version 1, all Declarations of Independence are always automatically accepted._
 
 ## The "Jurisigraph" or "J-Graph":
 Since a picture is worth a bajillion words, here is a visualization of the Jurisdiction-Graph, ie. **"Jurisigraph"** or **"J-Graph"**-- the J-Graph shows the state of jurisdiction in my universe at any given point in time.  (Ie. Who is being ruled by whom and the hierarchy of jurisdiction-- ie. what laws you (a subject) are subject to.)
@@ -38,7 +38,7 @@ Since a picture is worth a bajillion words, here is a visualization of the Juris
 > My thinking is "no" at the moment.  If I do ever attempt to implement this feature one day, the "Truth Compatibility Engine" (Future Idea #3) is going to be super-important to figure out.
 3. Eventually, "laws and proclamations" can be reduced to mathematical truth statements.  Only allow nations with compatible systems of law to submit/accept each other.  An example:
 > _Bobville has promulgated a law:  "Every Sunday you must eat a Cheeseburger."_ \
-> _Alicetown has promulgated a law:  "We are all vegetarians.  Eating beef is illegal."_ \
+> _Alicetown has promulgated a law:  "We are all vegetarians.  Eating beef is illegal."_
 >
 > In this example Bobville's submission of subservience to Alicetown would be rejected.  (The assumption here being all cheeseburgers in this universe are beef and Beyond Meat/Impossible Burgers don't exist.)
 4. Man, should I rename _"Submit Application of Subservience"_ to _"Declare Allegiance?"_  _"Declare Allegiance"_ is semantically similar but doesn't connote (to the same degree, I feel) the _**hierarchical nature of submissions**_.  OTHO, I can totally see  this naming convention blowing up in my face one day and outraging certain people in the future.  Ugh.  Choices, choices…
