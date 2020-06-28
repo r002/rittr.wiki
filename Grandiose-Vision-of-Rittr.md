@@ -1,0 +1,3 @@
+Jeff Bezos famously commands all of his people to write "one-page user stories" of any product before they do anything. Here is my "user-story" for Rittr:
+
+Imagine a world...
