@@ -32,3 +32,7 @@ Should all functions return a 'status' field? And then should 'user' be a field 
 ---
 
 5.  After logging in with an OTP (that expires in 20min), should user be assigned a longer-lasting session cookie?  Or just use OTP when promulgating?  Is it worth creating a separate `sessions` db table?  Or is `otp` table sufficient for recording/tracking everything? Best practice? (Note that app is currently a SPA. So we don't need to worry about navigation between pages while user is logged in.)
+
+---
+
+6. Are there any security concerns with just passing around the OTP in plaintext around in the GET var?
