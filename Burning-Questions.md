@@ -35,4 +35,4 @@ Should all functions return a 'status' field? And then should 'user' be a field 
 
 ---
 
-6. Are there any security concerns with just passing around the OTP in plaintext around in the GET var?
+6. Are there any security concerns with just passing around the OTP in plaintext around in the GET var?  Use JWT?  Or just use manually generated `crypto.randomBytes(48).toString('base64')` (`auth-serivce.js`)?
