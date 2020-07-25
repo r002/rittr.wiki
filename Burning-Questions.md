@@ -16,3 +16,7 @@ Eg.
 ```
 
 Should all functions return a 'status' field? And then should 'user' be a field in the 'payload' field? Or should 'user' just BE the actual payload?
+
+---
+
+2.  Should all GUI methods be invoked via a REST API call?  Eg. Currently, I've already made `promulgate(..)` a REST API call. But should I also make `get_edicts(..)` a REST API call as well? Basically, should all of my core services essentially be exposed as REST API calls? Pros/cons? SoA/micro-services for everything?
