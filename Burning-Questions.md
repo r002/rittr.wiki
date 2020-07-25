@@ -36,3 +36,7 @@ Should all functions return a 'status' field? And then should 'user' be a field 
 ---
 
 6. Are there any security concerns with just passing around the OTP in plaintext around in the GET var?  Use JWT?  Or just use manually generated `crypto.randomBytes(48).toString('base64')` (`auth-serivce.js`)?
+
+---
+
+7.  What is the best practice?  `get_edicts = async (user_id)` or `get_edicts = async (user)` ?  Also should the req obj of the JSON API call be {user_id: xyz} or just xyz?  Standardize to always just make the req obj JSON instead of plain text?
