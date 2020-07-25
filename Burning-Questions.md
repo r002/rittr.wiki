@@ -20,3 +20,11 @@ Should all functions return a 'status' field? And then should 'user' be a field 
 ---
 
 2.  Should all GUI methods be invoked via a REST API call?  Eg. Currently, I've already made `promulgate(..)` a REST API call. But should I also make `get_edicts(..)` a REST API call as well? Basically, should all of my core services essentially be exposed as REST API calls? Pros/cons? SoA/micro-services for everything?
+
+---
+
+3.  What are the pros/cons in JS of using objects vs dictionaries? Eg. In `Edict-Service-Test.js` I could pass in an `edict` obj or a dictionary obj with the same fields. Is there a best practice?
+
+---
+
+4.  Intermediary async functions?  Best practice?
