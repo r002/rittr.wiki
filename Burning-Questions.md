@@ -65,6 +65,8 @@ Should all functions return a 'status' field? And then should 'user' be a field 
 
 13. If an `alpha relationship` already exists and is attempted to be _**re-added**_, what is the best practice behavior? Reject repeat addition? Overwrite relationship? Inform user? Or should it just always succeed?
 
+    Should the REST API just return `{"status": 1}` ?
+
 ---
 
 14. Is a separate `errCode` field necessary? Or is embedding `errCode` inside of `errMsg` sufficient?  Any considerations/concerns for logging?  Or will everything eventually just be grepped anyway?
