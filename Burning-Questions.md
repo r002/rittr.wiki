@@ -44,3 +44,7 @@ Should all functions return a 'status' field? And then should 'user' be a field 
 ---
 
 8. Should I write tests to test a failed API call?  For example, `get_edicts(..)` with an invalid OTP?
+
+---
+
+9. What is best practice? Load edicts on pageload via controller? Or load via JSON REST API call via AJAX? Eg. `get_edicts(..)`.
