@@ -48,3 +48,7 @@ Should all functions return a 'status' field? And then should 'user' be a field 
 ---
 
 9. What is best practice? Load edicts on pageload via controller? Or load via JSON REST API call via AJAX? Eg. `get_edicts(..)`.
+
+---
+
+10. Auth should be checked in the `get_edicts_api(..)` publicly exposed wrapper, correct? Best practice?
