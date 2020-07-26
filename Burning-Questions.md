@@ -68,3 +68,11 @@ Should all functions return a 'status' field? And then should 'user' be a field 
 ---
 
 14. Is a separate `errCode` field necessary? Or is embedding `errCode` inside of `errMsg` sufficient?  Any considerations/concerns for logging?  Or will everything eventually just be grepped anyway?
+
+---
+
+15. How often to refactor and address technical debt?  Eg. In the beginning, I used `:id` and `/route_api/`.  But then starting with `/get_users/`, I started using `/route_auth_api/` and `:uid`.  I haven't returned to change any of the old functions because I don't want to break their tests/refactor.  But eventually, I need to make everything consistent.  When?  Best practice?
+
+---
+
+16.  What is the best practice around creating JIRAs?  So far, I've just created a single JIRA (eg. `#6: All UserService functions and tests`) and have literally been committing every single feature and bug-fix that touches UserService against JIRA #6. What is best practice?
