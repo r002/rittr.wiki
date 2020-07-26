@@ -60,3 +60,7 @@ Should all functions return a 'status' field? And then should 'user' be a field 
 ---
 
 12. When a user follows another user, should that 'follow' be modeled as a standalone 'relationship' (eg. in a 'relationship' db table/model. `/v1/relationships`). Or be modeled in a the context of a user? Eg. `/v1/user/1/alphas`
+
+---
+
+13. If an `alpha relationship` already exists and is attempted to be _**re-added**_, what is the best practice behavior? Reject repeat addition? Overwrite relationship? Inform user? Or should it just always succeed?
