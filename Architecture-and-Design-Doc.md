@@ -2,8 +2,16 @@ To-do...
 
 ---
 
+### Lessons
+1. Working on this project has made me realize that you can actually go a long, long way in programming/web-dev without knowing what you're actually doing. Eg. An apt comparison is trading options. Tons of people trade options online completely ignorant of 'assignment risk' or actually knowing what they're doing. (And Robinhood lets them do it!)
+
+2. Writing proper tests changes the whole way you think about software development. Knowing you must write tests forces you to code a very specific way.
+
+---
+
 ### Motivations
 1. I was looking for an excuse to learn `node.js`.  This was it!  Needed to learn entirely from scratch though.
 2. Was also looking for an excuse to learn a push technology. Found `SSE`. (Alternative candidate was `web sockets`.) Finally decided to use `SSE` here though.
 3. Wanted to see how minimally I could build out a webapp in 2020. Deliberately tried to use as few libraries as possible. Eg. No `jQuery`!
-4. I hope Rittr can be a `"model project"`-- ie. I take the time to actually do everything correctly (write tests! Email auth! A real `JSON REST API`! Proper error codes! `CI/CD`! `GitHub Workflow Actions`! Etc) so I can forever reference it in the future for best practices.
+4. Additionally, from my previous experience with Django, I realized that learning is ORM is actual work! Even if the ORM does lots of 'magic' for you behind the scenes, you still need to learn its syntax (eg. What to do on conflict, aggregation selects, etc). Thus, if I had to learn something new anyway, I figured I might as well use this chance to actually properly learn psql syntax!
+5. I hope Rittr can be a `"model project"`-- ie. I take the time to actually do everything correctly (write tests! Email auth! A real `JSON REST API`! Proper error codes! `CI/CD`! `GitHub Workflow Actions`! Etc) so I can forever reference it in the future for best practices.
