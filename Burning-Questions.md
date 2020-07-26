@@ -56,3 +56,7 @@ Should all functions return a 'status' field? And then should 'user' be a field 
 ---
 
 11. Review best practice for what constitutes a good test. Examples: `get_users(..)` and the api functions.
+
+---
+
+12. When a user follows another user, should that 'follow' be modeled as a standalone 'relationship' (eg. in a 'relationship' db table/model. `/v1/relationships`). Or be modeled in a the context of a user? Eg. `/v1/user/1/alphas`
