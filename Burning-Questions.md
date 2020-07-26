@@ -77,4 +77,8 @@ Should all functions return a 'status' field? And then should 'user' be a field 
 
 ---
 
-16.  What is the best practice around creating JIRAs?  So far, I've just created a single JIRA (eg. `#6: All UserService functions and tests`) and have literally been committing every single feature and bug-fix that touches UserService against JIRA #6. What is best practice?
+16. What is the best practice around creating JIRAs?  So far, I've just created a single JIRA (eg. `#6: All UserService functions and tests`) and have literally been committing every single feature and bug-fix that touches UserService against JIRA #6. What is best practice?
+
+---
+
+17. Should `alphas` and `users` be different test suites?
