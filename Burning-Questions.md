@@ -40,3 +40,7 @@ Should all functions return a 'status' field? And then should 'user' be a field 
 ---
 
 7.  What is the best practice?  `get_edicts = async (user_id)` or `get_edicts = async (user)` ?  Also should the req obj of the JSON API call be {user_id: xyz} or just xyz?  Standardize to always just make the req obj JSON instead of plain text?
+
+---
+
+8. Should I write tests to test a failed API call?  For example, `get_edicts(..)` with an invalid OTP?
