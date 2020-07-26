@@ -52,3 +52,7 @@ Should all functions return a 'status' field? And then should 'user' be a field 
 ---
 
 10. Auth should be checked in the `get_edicts_api(..)` publicly exposed wrapper, correct? Best practice?
+
+---
+
+11. Review best practice for what constitutes a good test. Examples: `get_users(..)` and the api functions.
