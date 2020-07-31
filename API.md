@@ -44,6 +44,11 @@ http://localhost:5000/v1/user/1/alphas?otp=mock_otp_for_tests_good_until_2021
          id: 2,
          name: "Alice",
          sovereignty: "Alicetown"
+      },
+      {
+         id: 3,
+         name: "Bob",
+         sovereignty: "Bobville"
       }
    ]
 }
@@ -55,14 +60,6 @@ http://localhost:5000/v1/user/1/others?otp=mock_otp_for_tests_good_until_2021
 {
    status: 1,
    others: [
-      {
-         id: 3,
-         name: "Bob",
-         sovereignty: "Bobville",
-         email: "bob@example.com",
-         created_on: "2020-07-31T05:13:26.682Z",
-         last_login: null
-      },
       {
          id: 4,
          name: "Charlie",
@@ -89,6 +86,20 @@ http://localhost:5000/v1/user/1/edictstream?otp=mock_otp_for_tests_good_until_20
 {
    status: 1,
    edictstream: [
+      {
+         id: 6,
+         user_id: 3,
+         name: "Bob",
+         law: "Bob Edict Seed #2.",
+         created_on: "2020-07-31T05:27:17.768Z"
+      },
+      {
+         id: 5,
+         user_id: 3,
+         name: "Bob",
+         law: "Bob Edict Seed #1.",
+         created_on: "2020-07-31T05:27:17.767Z"
+      },
       {
          id: 4,
          user_id: 2,
