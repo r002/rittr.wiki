@@ -11,10 +11,40 @@ http://localhost:5000/v1/user/1/alphas?otp=mock_otp_for_tests_good_until_2021
 
 ### Get all others (non-followed users) for a user:
 http://localhost:5000/v1/user/1/others?otp=mock_otp_for_tests_good_until_2021
+```
+{
+   status: 1,
+   others: [
+      {
+         id: 3,
+         name: "Bob",
+         sovereignty: "Bobville",
+         email: "bob@example.com",
+         created_on: "2020-07-31T05:13:26.682Z",
+         last_login: null
+      },
+      {
+         id: 4,
+         name: "Charlie",
+         sovereignty: "Charlie Island",
+         email: "charlie@example.com",
+         created_on: "2020-07-31T05:13:26.682Z",
+         last_login: null
+      },
+      {
+         id: 5,
+         name: "Mr. Duplicate",
+         sovereignty: "Duplicate Land",
+         email: "duplicate@example.com",
+         created_on: "2020-07-31T05:13:26.682Z",
+         last_login: null
+      }
+   ]
+}
+```
 
 ### Get unified EdictStream for a user:
 http://localhost:5000/v1/user/1/edictstream?otp=mock_otp_for_tests_good_until_2021
-
 ```
 {
    status: 1,
