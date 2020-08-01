@@ -82,3 +82,7 @@ Should all functions return a 'status' field? And then should 'user' be a field 
 ---
 
 17. Should `alphas` and `users` be different test suites?
+
+---
+
+18. Should the payload for a `delete`, `post`, or `put` be in the URL string or in the body of the request? Best practice?
