@@ -85,4 +85,6 @@ Should all functions return a 'status' field? And then should 'user' be a field 
 
 ---
 
-18. Should the payload for a `delete`, `post`, or `put` be in the URL string or in the body of the request? Best practice?
+18. Should the payload for a `delete`, `post`, or `put` be in the URL string or in the body of the request? Best practice? \
+https://stackoverflow.com/questions/4191593/is-it-considered-bad-practice-to-perform-http-post-without-entity-body \
+https://dzone.com/articles/rest-api-path-vs-request-body-parameters
