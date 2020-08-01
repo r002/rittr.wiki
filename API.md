@@ -43,12 +43,14 @@ http://localhost:5000/v1/user/1/alphas?otp=mock_otp_for_tests_good_until_2021
       {
          id: 2,
          name: "Alice",
-         sovereignty: "Alicetown"
+         sovereignty: "Alicetown",
+         created_on: "2020-08-01T04:10:02.374Z"
       },
       {
          id: 3,
          name: "Bob",
-         sovereignty: "Bobville"
+         sovereignty: "Bobville",
+         created_on: "2020-08-01T04:10:02.374Z"
       }
    ]
 }
