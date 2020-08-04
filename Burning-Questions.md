@@ -95,5 +95,5 @@ https://dzone.com/articles/do-you-need-put-and-patch
 
 ---
 
-19. Heartbeat health checks via REST GET or POST? Server needs to periodically ascertain whether of client is still alive. If client has died, then Server can end its SSE connection. \
+19. Heartbeat health checks via REST GET or POST? Each client needs to periodically heartbeat the server (via GET or POST?) to inform the server the client still lives. If client has died, then server can end its SSE connection. \
 https://softwareengineering.stackexchange.com/questions/380792/implementing-heartbeat-using-rest-api
