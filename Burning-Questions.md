@@ -91,3 +91,9 @@ https://stackoverflow.com/questions/4191593/is-it-considered-bad-practice-to-per
 https://stackoverflow.com/questions/978061/http-get-with-request-body \
 https://dzone.com/articles/rest-api-path-vs-request-body-parameters \
 https://dzone.com/articles/do-you-need-put-and-patch
+
+
+---
+
+19. Heartbeat health checks via REST GET or POST? Server needs to periodically ascertain whether of client is still alive. If client has died, then Server can end its SSE connection. \
+https://softwareengineering.stackexchange.com/questions/380792/implementing-heartbeat-using-rest-api
