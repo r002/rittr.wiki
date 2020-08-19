@@ -18,6 +18,21 @@
 - https://medium.com/hashmapinc/rest-good-practices-for-api-design-881439796dc9
 - https://softwareengineering.stackexchange.com/questions/380792/implementing-heartbeat-using-rest-api
 
+### SSE:
+- https://html.spec.whatwg.org/multipage/server-sent-events.html#eventsource-push
+- https://www.html5rocks.com/en/tutorials/eventsource/basics/
+
+### Redis:
+- https://redis.io/topics/introduction
+- https://redis.io/topics/replication
+- https://redis.io/topics/cluster-spec
+
+### JS:
+- https://medium.com/poka-techblog/simplify-your-javascript-use-map-reduce-and-filter-bd02c593cc2d
+- https://pawelgrzybek.com/til-the-power-of-json-stringify-replacer-parameter/
+- https://stackoverflow.com/questions/48366563/es6-singleton-vs-instantiating-a-class-once
+- https://stackoverflow.com/questions/1479319/simplest-cleanest-way-to-implement-singleton-in-javascript
+
 ### UX:
 - https://css-tricks.com/snippets/css/complete-guide-grid/
 - https://css-tricks.com/snippets/css/a-guide-to-flexbox/
