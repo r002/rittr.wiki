@@ -21,6 +21,10 @@
 ### SSE:
 - https://html.spec.whatwg.org/multipage/server-sent-events.html#eventsource-push
 - https://www.html5rocks.com/en/tutorials/eventsource/basics/
+- https://apifriends.com/api-streaming/server-sent-events
+- https://stackoverflow.com/questions/24564030/is-an-eventsource-sse-supposed-to-try-to-reconnect-indefinitely
+- https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events
+- https://www.html5rocks.com/en/tutorials/eventsource/basics/
 
 ### Redis:
 - https://redis.io/topics/introduction
@@ -32,6 +36,11 @@
 - https://pawelgrzybek.com/til-the-power-of-json-stringify-replacer-parameter/
 - https://stackoverflow.com/questions/48366563/es6-singleton-vs-instantiating-a-class-once
 - https://stackoverflow.com/questions/1479319/simplest-cleanest-way-to-implement-singleton-in-javascript
+- https://www.geeksforgeeks.org/objects-in-javascript/
+- https://www.geeksforgeeks.org/map-vs-object-in-javascript/
+- https://stackoverflow.com/questions/18541940/map-vs-object-in-javascript
+- https://medium.com/front-end-weekly/es6-map-vs-object-what-and-when-b80621932373
+- https://medium.com/@yyang0903/static-objects-static-methods-in-es6-1c026dbb8bb1
 
 ### UX:
 - https://css-tricks.com/snippets/css/complete-guide-grid/
