@@ -17,6 +17,7 @@
 - https://stackoverflow.com/questions/3297048/403-forbidden-vs-401-unauthorized-http-responses
 - https://medium.com/hashmapinc/rest-good-practices-for-api-design-881439796dc9
 - https://softwareengineering.stackexchange.com/questions/380792/implementing-heartbeat-using-rest-api
+- https://en.wikipedia.org/wiki/Cryptographic_nonce
 
 ### SSE:
 - https://html.spec.whatwg.org/multipage/server-sent-events.html#eventsource-push
@@ -52,6 +53,13 @@
 - https://developer.mozilla.org/en-US/docs/Web/CSS/repeat
 - https://www.w3schools.com/css/css3_box-sizing.asp
 - https://css-tricks.com/almanac/properties/g/grid-rows-columns/
+
+### Misc + /r/place:
+- https://redditblog.com/2017/04/13/how-we-built-rplace/
+- https://www.reddit.com/r/redditdata/comments/6640ru/place_datasets_april_fools_2017/
+- https://www.reddit.com/r/redditdata/comments/81gude/the_evolution_of_data_at_reddit/
+- https://redditblog.com/2018/02/28/the-evolution-of-data-at-reddit/
+- https://a16z.com/2020/04/18/its-time-to-build/
 
 ---
 
