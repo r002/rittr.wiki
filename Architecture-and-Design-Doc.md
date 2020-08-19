@@ -1,9 +1,22 @@
 ## Reference Links
 
+### Twitter:
+- https://developer.twitter.com/en/docs/tweets/timelines/api-reference/get-statuses-user_timeline
+- https://stackoverflow.com/questions/8471489/find-all-tweets-from-a-user-not-just-the-first-3-200
+- https://twitter.com/BernieSanders/status/1278779710948945921
+- https://twitter.com/BarackObama/status/1288939275334057984
+- https://twitter.com/JoeBiden/status/1289964174575976449
+- https://twitter.com/realDonaldTrump/status/1289741750680993794
+
+### DB:
+- https://stackoverflow.com/questions/38481829/postgresql-character-with-byte-sequence-0xc2-0x81-in-encoding-utf8-has-no-equ
+
 ### Server:
+- https://stackoverflow.com/questions/33748847/how-do-i-update-ejs-template-ajax
 - http://expressjs.com/en/api.html#res.json
 - https://stackoverflow.com/questions/3297048/403-forbidden-vs-401-unauthorized-http-responses
 - https://medium.com/hashmapinc/rest-good-practices-for-api-design-881439796dc9
+- https://softwareengineering.stackexchange.com/questions/380792/implementing-heartbeat-using-rest-api
 
 ### UX:
 - https://css-tricks.com/snippets/css/complete-guide-grid/
@@ -13,6 +26,8 @@
 - https://gridbyexample.com/examples/page-layout/
 - https://gridbyexample.com/examples/example14/
 - https://developer.mozilla.org/en-US/docs/Web/CSS/repeat
+- https://www.w3schools.com/css/css3_box-sizing.asp
+- https://css-tricks.com/almanac/properties/g/grid-rows-columns/
 
 ---
 
