@@ -1,4 +1,10 @@
-## Authenticated REST GET API:
+## Rittr Endpoints
+
+- https://rittr.herokuapp.com/v1/user/1/edictstream?otp=mock_otp_for_tests_good_until_2021
+
+---
+
+## Authenticated REST GET API
 
 ### Get all edicts for a user:
 http://localhost:5000/v1/user/1/edicts?otp=mock_otp_for_tests_good_until_2021
