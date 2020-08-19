@@ -1,15 +1,29 @@
-To-do...
+## Reference Links
+
+### Server:
+- http://expressjs.com/en/api.html#res.json
+- https://stackoverflow.com/questions/3297048/403-forbidden-vs-401-unauthorized-http-responses
+- https://medium.com/hashmapinc/rest-good-practices-for-api-design-881439796dc9
+
+### UX:
+- https://css-tricks.com/snippets/css/complete-guide-grid/
+- https://css-tricks.com/snippets/css/a-guide-to-flexbox/
+- https://responsivedesign.is/articles/difference-between-sass-and-scss/
+- https://gridbyexample.com/examples/example1/
+- https://gridbyexample.com/examples/page-layout/
+- https://gridbyexample.com/examples/example14/
+- https://developer.mozilla.org/en-US/docs/Web/CSS/repeat
 
 ---
 
-### Lessons
+### Lessons:
 1. Working on this project has made me realize that you can actually go a long, long way in programming/web-dev without knowing what you're actually doing. Eg. An apt comparison is trading options. Tons of people trade options online completely ignorant of 'assignment risk' or actually knowing what they're doing. (And Robinhood lets them do it!)
 
 2. Writing proper tests changes the whole way you think about software development. Knowing you must write tests forces you to code a very specific way.
 
 ---
 
-### Motivations
+### Motivations:
 1. I was looking for an excuse to learn `node.js`.  This was it!  Needed to learn entirely from scratch though.
 2. Was also looking for an excuse to learn a push technology. Found `SSE`. (Alternative candidate was `web sockets`.) Finally decided to use `SSE` here though.
 3. Wanted to see how minimally I could build out a webapp in 2020. Deliberately tried to use as few libraries as possible. Eg. No `jQuery`!
