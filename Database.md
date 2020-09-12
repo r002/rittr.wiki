@@ -1,4 +1,19 @@
 ```
+rittr_dev=> select * from users;
+ id |      name      | sovereignty |        email        |   avatar    |         created_on         | last_login
+----+----------------+-------------+---------------------+-------------+----------------------------+------------
+  1 | Robert         | Robertland  | robert@ilope.org    | olaf.png    | 2020-09-12 14:28:59.018256 |
+  2 | Bernie         | Berntopia   | bernie@example.com  | bernie.png  | 2020-09-12 14:28:59.021901 |
+  3 | Joe            | Joeville    | joe@example.com     | biden.jpg   | 2020-09-12 14:28:59.022846 |
+  4 | Obama          | Obamatown   | obama@example.com   | obama.jpg   | 2020-09-12 14:28:59.023714 |
+  5 | Trump          | Trumplandia | trump@example.com   | trump.jpg   | 2020-09-12 14:28:59.024612 |
+  6 | Anna           | Arendelle   | Anna@example.com    | anna.png    | 2020-09-12 14:28:59.025581 |
+  7 | Taylor Swift   | Taylortown  | taylor@example.com  | taylor.png  | 2020-09-12 14:28:59.026274 |
+  8 | Dwayne Johnson | Rockworld   | TheRock@example.com | therock.png | 2020-09-12 14:28:59.026939 |
+(8 rows)
+```
+
+```
 rittr_dev=> select * from edict_mediums;
  id | medium |         created_on
 ----+--------+----------------------------
