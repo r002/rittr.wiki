@@ -1,3 +1,3 @@
 ### Current User Client (11/16/20):
 
-![](https://user-images.githubusercontent.com/45280066/99299938-f551bc00-2819-11eb-8d51-49af818d959f.png)
+![](https://user-images.githubusercontent.com/45280066/99300560-c7b94280-281a-11eb-825a-84465dace0d6.png)
